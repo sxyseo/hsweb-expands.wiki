@@ -4,8 +4,10 @@
 `git clone https://github.com/hs-web/hsweb-expands.git`
 #### 2.然后运行mvn install时跳过Test
 `mvn install -DskipTests`
-#### 或者
+使用 mvn package -DskipTests 跳过单元测试，但是会继续编译；如果没时间修改单元测试的bug，或者单元测试编译错误。
+#### 或者（推荐）
 `mvn install -Dmaven.test.skip=true`
+#### 使用maven.test.skip，不但跳过单元测试的运行，也跳过测试代码的编译。
 #### 也可以修改pom文件
 `<project>  
   [...]  
